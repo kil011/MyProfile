@@ -36,6 +36,10 @@ payload:
 - DOMAIN-SUFFIX,stripe.network
 - DOMAIN-SUFFIX,sift.com
 - DOMAIN-SUFFIX,siftscience.com
+- DOMAIN-SUFFIX,statsig.com
+- DOMAIN-SUFFIX,statsigapi.net
+- DOMAIN-SUFFIX,featureassets.org
+- DOMAIN-SUFFIX,prodregistryv2.org
 - DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
 
 # Gemini Notebook
@@ -67,6 +71,7 @@ payload:
 - DOMAIN,production-openaicom-storage.azureedge.net
 - DOMAIN,browser-intake-datadoghq.com
 - DOMAIN,openai.qualtrics.com
+- DOMAIN,chat.openai.com.cdn.cloudflare.net
 - DOMAIN,openaiassets.blob.core.windows.net
 - DOMAIN,openaicomproductionae4b.blob.core.windows.net
 
@@ -90,6 +95,8 @@ payload:
 - DOMAIN-SUFFIX,claudestudio.com
 - DOMAIN-SUFFIX,claudeusercontent.com
 - DOMAIN,servd-anthropic-website.b-cdn.net
+- IP-CIDR,160.79.104.0/21,no-resolve
+- IP-CIDR6,2607:6bc0::/48,no-resolve
 
 # PayPal
 - DOMAIN-SUFFIX,paypal.com
