@@ -1,5 +1,6 @@
 payload:
 # My List
+- DOMAIN-SUFFIX,cloudflare.com
 - DOMAIN-SUFFIX,msisurfaces.com
 - DOMAIN-SUFFIX,jianguoyun.com
 - DOMAIN-SUFFIX,we.tl
