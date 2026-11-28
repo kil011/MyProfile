@@ -486,7 +486,7 @@ payload:
 - DOMAIN-SUFFIX,chinaz.net
 
 # ===== Life =====
-# Local
+# Local Life
 - DOMAIN-SUFFIX,meituan.com
 - DOMAIN-SUFFIX,meituan.net
 - DOMAIN-SUFFIX,sankuai.com
@@ -526,7 +526,7 @@ payload:
 - DOMAIN-SUFFIX,ganji.com
 - DOMAIN-SUFFIX,ganjistatic1.com
 
-# Auto
+# Auto & Property
 - DOMAIN-SUFFIX,bitauto.com
 - DOMAIN-SUFFIX,che168.com
 - DOMAIN-SUFFIX,guazi.com
@@ -583,7 +583,7 @@ payload:
 - DOMAIN-SUFFIX,babytreeimg.com
 - DOMAIN-SUFFIX,xiumi.us
 
-# News
+# News & Tech
 - DOMAIN-SUFFIX,36kr.com
 - DOMAIN-SUFFIX,huxiucdn.com
 - DOMAIN-SUFFIX,ifeng.com
@@ -667,7 +667,7 @@ payload:
 - DOMAIN-SUFFIX,cctvpic.com
 - DOMAIN-SUFFIX,livechina.com
 
-# Video
+# Video & Live
 - DOMAIN-SUFFIX,huya.com
 - DOMAIN-SUFFIX,msstatic.com
 - DOMAIN-SUFFIX,huajiao.com
@@ -688,7 +688,7 @@ payload:
 - DOMAIN-SUFFIX,douyuscdn.com
 - DOMAIN-SUFFIX,douyutv.com
 
-# Music
+# Music & Audio
 - DOMAIN-SUFFIX,kugou.com
 - DOMAIN-SUFFIX,koowo.com
 - DOMAIN-SUFFIX,taihe.com
@@ -711,7 +711,7 @@ payload:
 - DOMAIN-SUFFIX,thundercdn.com
 - DOMAIN-SUFFIX,xunlei.com
 
-# Storage
+# Downloads & Storage
 - DOMAIN-SUFFIX,115.com
 - DOMAIN-SUFFIX,baidupan.com
 - DOMAIN-SUFFIX,lanzou.com
@@ -725,7 +725,7 @@ payload:
 - DOMAIN-SUFFIX,yinxiang.com
 
 # ===== Games =====
-# Gaming
+# Game Media
 - DOMAIN-SUFFIX,17173.com
 - DOMAIN-SUFFIX,178.com
 - DOMAIN-SUFFIX,3dmgame.com
