@@ -170,6 +170,14 @@ payload:
 - DOMAIN-SUFFIX,host.livekit.cloud
 - DOMAIN-SUFFIX,turn.livekit.cloud
 
+# Perplexity
+- DOMAIN-SUFFIX,perplexity.ai
+
+# Grok
+- DOMAIN-SUFFIX,x.ai
+- DOMAIN-SUFFIX,grok.com
+- DOMAIN-SUFFIX,grokipedia.com
+
 # Anthropic
 - DOMAIN-SUFFIX,ant.dev
 - DOMAIN-SUFFIX,anthropic.com
@@ -354,6 +362,41 @@ payload:
 - DOMAIN-SUFFIX,ampproject.org
 - DOMAIN-SUFFIX,firebaseio.com
 - DOMAIN-SUFFIX,pinimg.com
+
+# Zoom
+- DOMAIN-SUFFIX,zoom.us
+- DOMAIN-SUFFIX,zoom.com
+
+# Notion
+- DOMAIN-SUFFIX,notion.so
+- DOMAIN-SUFFIX,notion.com
+- DOMAIN-SUFFIX,notion.site
+- DOMAIN-SUFFIX,notion-static.com
+- DOMAIN-SUFFIX,notion.new
+
+# Slack
+- DOMAIN-SUFFIX,slack.com
+- DOMAIN-SUFFIX,slack-edge.com
+- DOMAIN-SUFFIX,slack-files.com
+- DOMAIN-SUFFIX,slack-imgs.com
+- DOMAIN-SUFFIX,slack-msgs.com
+- DOMAIN-SUFFIX,slack-core.com
+- DOMAIN-SUFFIX,slackb.com
+
+# Dropbox
+- DOMAIN-SUFFIX,dropbox.com
+- DOMAIN-SUFFIX,dropboxusercontent.com
+- DOMAIN-SUFFIX,dropboxapi.com
+- DOMAIN-SUFFIX,dropboxstatic.com
+- DOMAIN-SUFFIX,getdropbox.com
+- DOMAIN-SUFFIX,db.tt
+
+# Canva
+- DOMAIN-SUFFIX,canva.com
+- DOMAIN-SUFFIX,canva-apps.com
+- DOMAIN-SUFFIX,canvacode.com
+- DOMAIN-SUFFIX,canva.link
+- DOMAIN-SUFFIX,canva.ai
 
 # Discord
 - DOMAIN-SUFFIX,discord.co
