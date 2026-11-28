@@ -9,10 +9,6 @@ payload:
 - DOMAIN-SUFFIX,loweslink.com
 - DOMAIN-SUFFIX,bjs.com
 - DOMAIN-SUFFIX,dollargeneral.com
-- DOMAIN-SUFFIX,kroger.com
-- DOMAIN-SUFFIX,gamestop.com
-- DOMAIN-SUFFIX,gamestop.ca
-- DOMAIN-SUFFIX,officedepot.com
 
 # AI General
 # - DOMAIN-SUFFIX,static.cloudflareinsights.com
@@ -41,15 +37,6 @@ payload:
 # - DOMAIN-SUFFIX,featureassets.org
 # - DOMAIN-SUFFIX,prodregistryv2.org
 # - DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
-
-# Gemini Notebook
-- DOMAIN-SUFFIX,notebook.google
-- DOMAIN-SUFFIX,notebook.google.com
-- DOMAIN-SUFFIX,notebooklm.google
-- DOMAIN-SUFFIX,notebooklm.google.com
-- DOMAIN-SUFFIX,labs-tailwind-pa.googleapis.com
-- DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
-- DOMAIN-SUFFIX,notebooklm-pa.googleapis.com
 
 # OpenAI
 # - DOMAIN-SUFFIX,chat.com
@@ -97,6 +84,15 @@ payload:
 # - DOMAIN,servd-anthropic-website.b-cdn.net
 # - IP-CIDR,160.79.104.0/21,no-resolve
 # - IP-CIDR6,2607:6bc0::/48,no-resolve
+
+# Gemini Notebook
+- DOMAIN-SUFFIX,notebook.google
+- DOMAIN-SUFFIX,notebook.google.com
+- DOMAIN-SUFFIX,notebooklm.google
+- DOMAIN-SUFFIX,notebooklm.google.com
+- DOMAIN-SUFFIX,labs-tailwind-pa.googleapis.com
+- DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
+- DOMAIN-SUFFIX,notebooklm-pa.googleapis.com
 
 # PayPal
 - DOMAIN-SUFFIX,paypal.com
