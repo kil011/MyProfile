@@ -163,7 +163,6 @@ payload:
 - DOMAIN-SUFFIX,msstatic.com
 - DOMAIN-SUFFIX,myunlu.com
 - DOMAIN-SUFFIX,nruan.com
-- DOMAIN-SUFFIX,nuomi.com
 - DOMAIN-SUFFIX,onedns.net
 - DOMAIN-SUFFIX,oneplus.com
 - DOMAIN-SUFFIX,onlinedown.net
@@ -229,7 +228,6 @@ payload:
 - DOMAIN-SUFFIX,yhd.com
 - DOMAIN-SUFFIX,yihaodianimg.com
 - DOMAIN-SUFFIX,yinxiang.com
-- DOMAIN-SUFFIX,yinyuetai.com
 - DOMAIN-SUFFIX,yuewen.com
 - DOMAIN-SUFFIX,yy.com
 - DOMAIN-SUFFIX,yystatic.com
@@ -332,8 +330,6 @@ payload:
 - DOMAIN-SUFFIX,tmall.com
 - DOMAIN-SUFFIX,tmall.hk
 - DOMAIN-SUFFIX,ucweb.com
-- DOMAIN-SUFFIX,xiami.com
-- DOMAIN-SUFFIX,xiami.net
 - DOMAIN-SUFFIX,ykimg.com
 - DOMAIN-SUFFIX,youku.com
 - DOMAIN-SUFFIX,qwen.ai
@@ -394,7 +390,6 @@ payload:
 - DOMAIN-SUFFIX,douyinpic.com
 - DOMAIN-SUFFIX,douyinstatic.com
 - DOMAIN-SUFFIX,douyinvod.com
-- DOMAIN-SUFFIX,feiliao.com
 - DOMAIN-SUFFIX,gifshow.com
 - DOMAIN-SUFFIX,huoshan.com
 - DOMAIN-SUFFIX,huoshanzhibo.com

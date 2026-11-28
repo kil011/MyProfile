@@ -131,7 +131,6 @@ payload:
 - DOMAIN-SUFFIX,launchdarkly.com
 - DOMAIN-SUFFIX,stripe.com
 - DOMAIN-SUFFIX,amplitude.com
-- DOMAIN-SUFFIX,challenges.cloudflare.com
 - DOMAIN-SUFFIX,datadoghq.com
 - DOMAIN-SUFFIX,mixpanel.com
 - DOMAIN-SUFFIX,posthog.com
@@ -212,8 +211,6 @@ payload:
 - DOMAIN-SUFFIX,ecto1usercontent.com
 - DOMAIN,hatch.ecto1.ai
 - DOMAIN,node.hatch.one
-- DOMAIN,meta.privacy-gateway.cloudflare.com
-- DOMAIN,meta.hpke-keys.privacy-gateway.cloudflare.com
 - DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
 - DOMAIN,meta-ohttp-config-prod.fastly-edge.com
 - DOMAIN-SUFFIX,llama.com
