@@ -6,74 +6,7 @@ payload:
 - DOMAIN-SUFFIX,yunso.net
 - DOMAIN-SUFFIX,wpengine.com
 
-# Cloudflare
-- DOMAIN-SUFFIX,cloudflare.com
-
-# Apple
-- DOMAIN-SUFFIX,testflight.apple.com
-- DOMAIN-SUFFIX,ess.apple.com
-- DOMAIN-SUFFIX,podcasts.apple.com
-- DOMAIN-SUFFIX,bookkeeper.itunes.apple.com
-
-# Jianguoyun
-- DOMAIN-SUFFIX,jianguoyun.com
-
-# WeTransfer
-- DOMAIN-SUFFIX,we.tl
-- DOMAIN-SUFFIX,wetransfer.net
-- DOMAIN-SUFFIX,wetransfer.com
-
-# Podcast
-- DOMAIN-SUFFIX,fusebox.fm
-- DOMAIN-SUFFIX,fireside.fm
-
-# Carrier
-- DOMAIN-SUFFIX,tello.com
-- DOMAIN-SUFFIX,t-mobile.com
-
-# Adobe
-- DOMAIN-SUFFIX,adobe.com
-- DOMAIN-SUFFIX,adobe.io
-
-# AdGuard
-- DOMAIN-SUFFIX,adguard.org
-- DOMAIN-SUFFIX,adguard.com
-- DOMAIN-SUFFIX,adguard-dns.com
-- DOMAIN-SUFFIX,adguard-dns.io
-- DOMAIN-SUFFIX,adtidy.org
-
-# Android
-- DOMAIN-SUFFIX,apkmirror.com
-- DOMAIN-SUFFIX,apkpure.com
-- DOMAIN-SUFFIX,androidpolice.com
-- DOMAIN-SUFFIX,modyolo.com
-
-# Image Tools
-- DOMAIN-SUFFIX,iloveimg.com
-- DOMAIN-SUFFIX,photopea.com
-- DOMAIN-SUFFIX,vectorpea.com
-
-# Z-Library
-- DOMAIN-SUFFIX,cdn-zlib.sk
-- DOMAIN-SUFFIX,fuckfbi.ru
-
-# TMDB
-- DOMAIN-SUFFIX,tmdb.com
-- DOMAIN-SUFFIX,tmdb.org
-
-# VesselFinder
-- DOMAIN-SUFFIX,vesselfinder.com
-- DOMAIN-SUFFIX,vesselfinder.net
-
-# SDK
-- DOMAIN-SUFFIX,revenuecat.com
-- DOMAIN-SUFFIX,braze.com
-- DOMAIN-SUFFIX,braze-images.com
-- DOMAIN-SUFFIX,optimizely.com
-
-# Speedtest
-- DOMAIN-SUFFIX,speedtest.net
-
+# ===== Network =====
 # IP Check
 - DOMAIN-SUFFIX,ippure.com
 - DOMAIN-SUFFIX,2ip.io
@@ -145,6 +78,13 @@ payload:
 - DOMAIN,checkip.amazonaws.com
 - DOMAIN,ip.skk.moe
 
+# Speedtest
+- DOMAIN-SUFFIX,speedtest.net
+
+# Cloudflare
+- DOMAIN-SUFFIX,cloudflare.com
+
+# ===== AI =====
 # AI General
 - DOMAIN-SUFFIX,static.cloudflareinsights.com
 - DOMAIN-SUFFIX,algolia.net
@@ -194,14 +134,6 @@ payload:
 - DOMAIN-SUFFIX,host.livekit.cloud
 - DOMAIN-SUFFIX,turn.livekit.cloud
 
-# Perplexity
-- DOMAIN-SUFFIX,perplexity.ai
-
-# Grok
-- DOMAIN-SUFFIX,x.ai
-- DOMAIN-SUFFIX,grok.com
-- DOMAIN-SUFFIX,grokipedia.com
-
 # Anthropic
 - DOMAIN-SUFFIX,ant.dev
 - DOMAIN-SUFFIX,anthropic.com
@@ -225,57 +157,15 @@ payload:
 - IP-CIDR,160.79.104.0/21,no-resolve
 - IP-CIDR6,2607:6bc0::/48,no-resolve
 
-# Meta
-- DOMAIN-SUFFIX,muse.ai
-- DOMAIN-SUFFIX,museai.com
-- DOMAIN-SUFFIX,meta.ai
-- DOMAIN-SUFFIX,meta.com
-- DOMAIN-SUFFIX,atmeta.com
-- DOMAIN-SUFFIX,metaaivm.com
-- DOMAIN-SUFFIX,metaaiusercontent.com
-- DOMAIN-SUFFIX,ecto1usercontent.com
-- DOMAIN,hatch.ecto1.ai
-- DOMAIN,node.hatch.one
-- DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
-- DOMAIN,meta-ohttp-config-prod.fastly-edge.com
-- DOMAIN-SUFFIX,llama.com
-- DOMAIN-SUFFIX,facebook.com
-- DOMAIN-SUFFIX,fb.com
-- DOMAIN-SUFFIX,fb.me
-- DOMAIN-SUFFIX,fbcdn.com
-- DOMAIN-SUFFIX,fbcdn.net
-- DOMAIN-SUFFIX,facebook.net
-- DOMAIN-SUFFIX,messenger.com
-- DOMAIN-SUFFIX,m.me
-- DOMAIN-SUFFIX,fbsbx.com
-- DOMAIN-SUFFIX,fb.gg
-- DOMAIN-SUFFIX,oculus.com
-- DOMAIN-SUFFIX,friendfeed.com
-- DOMAIN-SUFFIX,fbmessenger.com
-- DOMAIN-SUFFIX,fb.watch
-- DOMAIN-SUFFIX,fburl.com
-- DOMAIN-SUFFIX,fbsbx.net
-- DOMAIN-SUFFIX,tfbnw.net
-- DOMAIN-SUFFIX,oculuscdn.com
-- DOMAIN-SUFFIX,cdninstagram.com
-- DOMAIN-SUFFIX,instagram.com
-- DOMAIN-SUFFIX,instagr.am
-- DOMAIN-SUFFIX,ig.me
-- DOMAIN-SUFFIX,igcdn.com
-- DOMAIN-SUFFIX,igtv.com
-- DOMAIN-SUFFIX,threads.net
-- DOMAIN-SUFFIX,threads.com
+# Perplexity
+- DOMAIN-SUFFIX,perplexity.ai
 
-# Amazon
-- DOMAIN-SUFFIX,amazon.com
-- DOMAIN-SUFFIX,amazon.ca
-- DOMAIN-SUFFIX,amzn.com
-- DOMAIN-SUFFIX,amzn.to
-- DOMAIN-SUFFIX,media-amazon.com
-- DOMAIN-SUFFIX,ssl-images-amazon.com
-- DOMAIN-SUFFIX,images-amazon.com
-- DOMAIN-SUFFIX,amazonpay.com
+# Grok
+- DOMAIN-SUFFIX,x.ai
+- DOMAIN-SUFFIX,grok.com
+- DOMAIN-SUFFIX,grokipedia.com
 
+# ===== Big Tech =====
 # Google
 - DOMAIN-SUFFIX,fitbit.com
 - DOMAIN-SUFFIX,gfiber.com
@@ -298,209 +188,6 @@ payload:
 - DOMAIN-SUFFIX,notebook.google
 - DOMAIN-SUFFIX,notebooklm.google
 - DOMAIN-SUFFIX,crashlytics.com
-
-# Netflix
-- DOMAIN-SUFFIX,fast.com
-- DOMAIN-SUFFIX,netflix.com
-- DOMAIN-SUFFIX,netflix.net
-- DOMAIN-SUFFIX,netflixdnstest0.com
-- DOMAIN-SUFFIX,netflixdnstest1.com
-- DOMAIN-SUFFIX,netflixdnstest2.com
-- DOMAIN-SUFFIX,netflixdnstest3.com
-- DOMAIN-SUFFIX,netflixdnstest4.com
-- DOMAIN-SUFFIX,netflixdnstest5.com
-- DOMAIN-SUFFIX,netflixdnstest6.com
-- DOMAIN-SUFFIX,netflixdnstest7.com
-- DOMAIN-SUFFIX,netflixdnstest8.com
-- DOMAIN-SUFFIX,netflixdnstest9.com
-- DOMAIN-SUFFIX,nflxext.com
-- DOMAIN-SUFFIX,nflximg.com
-- DOMAIN-SUFFIX,nflximg.net
-- DOMAIN-SUFFIX,nflxso.net
-- DOMAIN-SUFFIX,nflxvideo.net
-- DOMAIN-SUFFIX,netflix.ca
-- DOMAIN-SUFFIX,nflxsearch.net
-- DOMAIN-SUFFIX,netflixdnstest10.com
-- DOMAIN-SUFFIX,netflixtechblog.com
-- DOMAIN-SUFFIX,netflixinvestor.com
-
-# TikTok
-- DOMAIN-SUFFIX,byteoversea.com
-- DOMAIN-SUFFIX,ibytedtos.com
-- DOMAIN-SUFFIX,ipstatp.com
-- DOMAIN-SUFFIX,muscdn.com
-- DOMAIN-SUFFIX,musical.ly
-- DOMAIN-SUFFIX,tik-tokapi.com
-- DOMAIN-SUFFIX,tiktok.com
-- DOMAIN-SUFFIX,tiktokcdn.com
-- DOMAIN-SUFFIX,tiktokv.com
-- DOMAIN-SUFFIX,byteeffect.com
-- DOMAIN-SUFFIX,byteintl.net
-- DOMAIN-SUFFIX,byteperf.com
-- DOMAIN-SUFFIX,bytev.com
-- DOMAIN-SUFFIX,ibyteimg.com
-- DOMAIN-SUFFIX,pangle.io
-- DOMAIN-SUFFIX,sgsnssdk.com
-- DOMAIN-SUFFIX,sstable.com
-- DOMAIN-SUFFIX,ttads.com
-- DOMAIN-SUFFIX,ttapis.com
-- DOMAIN-SUFFIX,ttlivecdn.com
-
-# Shipping
-- DOMAIN-SUFFIX,usps.com
-- DOMAIN-SUFFIX,ups.com
-- DOMAIN-SUFFIX,fedex.com
-- DOMAIN-SUFFIX,dhl.com
-- DOMAIN-SUFFIX,5idhl.com
-
-# Reddit
-- DOMAIN-SUFFIX,reddit.com
-- DOMAIN-SUFFIX,redd.it
-- DOMAIN-SUFFIX,redditstatic.com
-- DOMAIN-SUFFIX,redditmedia.com
-- DOMAIN-SUFFIX,redditblog.com
-- DOMAIN-SUFFIX,reddithelp.com
-- DOMAIN-SUFFIX,redditinc.com
-- DOMAIN-SUFFIX,redditmail.com
-- DOMAIN-SUFFIX,redditspace.com
-- DOMAIN-SUFFIX,redditstatus.com
-- DOMAIN-SUFFIX,reddit.app.link
-- DOMAIN-SUFFIX,reddit.map.fastly.net
-
-# LinkedIn
-- DOMAIN-SUFFIX,linkedin.com
-- DOMAIN-SUFFIX,linkedin-ei.com
-- DOMAIN-SUFFIX,licdn.com
-- DOMAIN-SUFFIX,lnkd.in
-- DOMAIN-SUFFIX,linkedin.at
-- DOMAIN-SUFFIX,bizographics.com
-- DOMAIN,l-0005.l-msedge.net
-- DOMAIN,e122475.dscg.akamaiedge.net
-- DOMAIN,linkedin.sc.omtrdc.net
-
-# Resources
-- DOMAIN-SUFFIX,android.com
-- DOMAIN-SUFFIX,appspot.com
-- DOMAIN-SUFFIX,adobedtm.com
-- DOMAIN-SUFFIX,ampproject.org
-- DOMAIN-SUFFIX,firebaseio.com
-- DOMAIN-SUFFIX,pinimg.com
-
-# Zoom
-- DOMAIN-SUFFIX,zoom.us
-- DOMAIN-SUFFIX,zoom.com
-
-# Notion
-- DOMAIN-SUFFIX,notion.so
-- DOMAIN-SUFFIX,notion.com
-- DOMAIN-SUFFIX,notion.site
-- DOMAIN-SUFFIX,notion-static.com
-- DOMAIN-SUFFIX,notion.new
-
-# Slack
-- DOMAIN-SUFFIX,slack.com
-- DOMAIN-SUFFIX,slack-edge.com
-- DOMAIN-SUFFIX,slack-files.com
-- DOMAIN-SUFFIX,slack-imgs.com
-- DOMAIN-SUFFIX,slack-msgs.com
-- DOMAIN-SUFFIX,slack-core.com
-- DOMAIN-SUFFIX,slackb.com
-
-# Dropbox
-- DOMAIN-SUFFIX,dropbox.com
-- DOMAIN-SUFFIX,dropboxusercontent.com
-- DOMAIN-SUFFIX,dropboxapi.com
-- DOMAIN-SUFFIX,dropboxstatic.com
-- DOMAIN-SUFFIX,getdropbox.com
-- DOMAIN-SUFFIX,db.tt
-
-# Canva
-- DOMAIN-SUFFIX,canva.com
-- DOMAIN-SUFFIX,canva-apps.com
-- DOMAIN-SUFFIX,canvacode.com
-- DOMAIN-SUFFIX,canva.link
-- DOMAIN-SUFFIX,canva.ai
-
-# Discord
-- DOMAIN-SUFFIX,discord.co
-- DOMAIN-SUFFIX,discord.com
-- DOMAIN-SUFFIX,discord.gg
-- DOMAIN-SUFFIX,discord.media
-- DOMAIN-SUFFIX,discordapp.com
-- DOMAIN-SUFFIX,discordapp.net
-
-# GitHub
-- DOMAIN-SUFFIX,github.com
-- DOMAIN-SUFFIX,github.io
-- DOMAIN-SUFFIX,githubapp.com
-- DOMAIN-SUFFIX,githubassets.com
-- DOMAIN-SUFFIX,githubusercontent.com
-- DOMAIN-SUFFIX,githubcopilot.com
-- DOMAIN-SUFFIX,ghcr.io
-- DOMAIN-SUFFIX,github.dev
-- DOMAIN-SUFFIX,github.blog
-- DOMAIN-SUFFIX,githubstatus.com
-- DOMAIN-SUFFIX,githubnext.com
-- DOMAIN-SUFFIX,github.ai
-- DOMAIN-SUFFIX,gh.io
-- DOMAIN-SUFFIX,git.io
-- DOMAIN-SUFFIX,ghe.com
-- DOMAIN-SUFFIX,githubsupport.com
-- DOMAIN,github-cloud.s3.amazonaws.com
-- DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
-- DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com
-- DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com
-- DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
-- DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
-
-# Pixiv
-- DOMAIN-SUFFIX,pixiv.net
-- DOMAIN-SUFFIX,pximg.net
-- DOMAIN-SUFFIX,fanbox.cc
-
-# Twitter
-- DOMAIN-SUFFIX,twitter.com
-- DOMAIN-SUFFIX,t.co
-- DOMAIN-SUFFIX,twimg.com
-- DOMAIN-SUFFIX,twimg.co
-- DOMAIN-SUFFIX,twimg.org
-- DOMAIN-SUFFIX,x.com
-
-# Telegram
-- DOMAIN-SUFFIX,tdesktop.com
-- DOMAIN-SUFFIX,telegra.ph
-- DOMAIN-SUFFIX,telegram.me
-- DOMAIN-SUFFIX,telegram.org
-- DOMAIN-SUFFIX,telesco.pe
-
-# WhatsApp
-- DOMAIN-SUFFIX,whatsapp.com
-- DOMAIN-SUFFIX,whatsapp.net
-- DOMAIN-SUFFIX,wa.me
-- DOMAIN-SUFFIX,whatsapp.org
-- DOMAIN-SUFFIX,whatsapp.info
-- DOMAIN-SUFFIX,whatsapp.cc
-- DOMAIN-SUFFIX,whatsappbrand.com
-
-# Wikipedia
-- DOMAIN-SUFFIX,wikimedia.org
-- DOMAIN-SUFFIX,wikipedia.org
-- DOMAIN-SUFFIX,wikibooks.org
-- DOMAIN-SUFFIX,mediawiki.org
-- DOMAIN-SUFFIX,toolforge.org
-- DOMAIN-SUFFIX,w.wiki
-- DOMAIN-SUFFIX,wikidata.org
-- DOMAIN-SUFFIX,wikimediacloud.org
-- DOMAIN-SUFFIX,wikimediafoundation.org
-- DOMAIN-SUFFIX,wikinews.org
-- DOMAIN-SUFFIX,wikiquote.org
-- DOMAIN-SUFFIX,wikisource.org
-- DOMAIN-SUFFIX,wikiversity.org
-- DOMAIN-SUFFIX,wikivoyage.org
-- DOMAIN-SUFFIX,wiktionary.org
-- DOMAIN-SUFFIX,wmcloud.org
-- DOMAIN-SUFFIX,wmflabs.org
-- DOMAIN-SUFFIX,wmfusercontent.org
 
 # Microsoft
 - DOMAIN-SUFFIX,aadrm.com
@@ -570,6 +257,163 @@ payload:
 - DOMAIN-SUFFIX,microsoftazuread-sso.com
 - DOMAIN-SUFFIX,microsoftonline.com
 
+# Apple
+- DOMAIN-SUFFIX,testflight.apple.com
+- DOMAIN-SUFFIX,ess.apple.com
+- DOMAIN-SUFFIX,podcasts.apple.com
+- DOMAIN-SUFFIX,bookkeeper.itunes.apple.com
+
+# Amazon
+- DOMAIN-SUFFIX,amazon.com
+- DOMAIN-SUFFIX,amazon.ca
+- DOMAIN-SUFFIX,amzn.com
+- DOMAIN-SUFFIX,amzn.to
+- DOMAIN-SUFFIX,media-amazon.com
+- DOMAIN-SUFFIX,ssl-images-amazon.com
+- DOMAIN-SUFFIX,images-amazon.com
+- DOMAIN-SUFFIX,amazonpay.com
+
+# Meta
+- DOMAIN-SUFFIX,muse.ai
+- DOMAIN-SUFFIX,museai.com
+- DOMAIN-SUFFIX,meta.ai
+- DOMAIN-SUFFIX,meta.com
+- DOMAIN-SUFFIX,atmeta.com
+- DOMAIN-SUFFIX,metaaivm.com
+- DOMAIN-SUFFIX,metaaiusercontent.com
+- DOMAIN-SUFFIX,ecto1usercontent.com
+- DOMAIN,hatch.ecto1.ai
+- DOMAIN,node.hatch.one
+- DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+- DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+- DOMAIN-SUFFIX,llama.com
+- DOMAIN-SUFFIX,facebook.com
+- DOMAIN-SUFFIX,fb.com
+- DOMAIN-SUFFIX,fb.me
+- DOMAIN-SUFFIX,fbcdn.com
+- DOMAIN-SUFFIX,fbcdn.net
+- DOMAIN-SUFFIX,facebook.net
+- DOMAIN-SUFFIX,messenger.com
+- DOMAIN-SUFFIX,m.me
+- DOMAIN-SUFFIX,fbsbx.com
+- DOMAIN-SUFFIX,fb.gg
+- DOMAIN-SUFFIX,oculus.com
+- DOMAIN-SUFFIX,friendfeed.com
+- DOMAIN-SUFFIX,fbmessenger.com
+- DOMAIN-SUFFIX,fb.watch
+- DOMAIN-SUFFIX,fburl.com
+- DOMAIN-SUFFIX,fbsbx.net
+- DOMAIN-SUFFIX,tfbnw.net
+- DOMAIN-SUFFIX,oculuscdn.com
+- DOMAIN-SUFFIX,cdninstagram.com
+- DOMAIN-SUFFIX,instagram.com
+- DOMAIN-SUFFIX,instagr.am
+- DOMAIN-SUFFIX,ig.me
+- DOMAIN-SUFFIX,igcdn.com
+- DOMAIN-SUFFIX,igtv.com
+- DOMAIN-SUFFIX,threads.net
+- DOMAIN-SUFFIX,threads.com
+
+# ===== Work =====
+# Zoom
+- DOMAIN-SUFFIX,zoom.us
+- DOMAIN-SUFFIX,zoom.com
+
+# Slack
+- DOMAIN-SUFFIX,slack.com
+- DOMAIN-SUFFIX,slack-edge.com
+- DOMAIN-SUFFIX,slack-files.com
+- DOMAIN-SUFFIX,slack-imgs.com
+- DOMAIN-SUFFIX,slack-msgs.com
+- DOMAIN-SUFFIX,slack-core.com
+- DOMAIN-SUFFIX,slackb.com
+
+# Notion
+- DOMAIN-SUFFIX,notion.so
+- DOMAIN-SUFFIX,notion.com
+- DOMAIN-SUFFIX,notion.site
+- DOMAIN-SUFFIX,notion-static.com
+- DOMAIN-SUFFIX,notion.new
+
+# Dropbox
+- DOMAIN-SUFFIX,dropbox.com
+- DOMAIN-SUFFIX,dropboxusercontent.com
+- DOMAIN-SUFFIX,dropboxapi.com
+- DOMAIN-SUFFIX,dropboxstatic.com
+- DOMAIN-SUFFIX,getdropbox.com
+- DOMAIN-SUFFIX,db.tt
+
+# Jianguoyun
+- DOMAIN-SUFFIX,jianguoyun.com
+
+# WeTransfer
+- DOMAIN-SUFFIX,we.tl
+- DOMAIN-SUFFIX,wetransfer.net
+- DOMAIN-SUFFIX,wetransfer.com
+
+# Adobe
+- DOMAIN-SUFFIX,adobe.com
+- DOMAIN-SUFFIX,adobe.io
+
+# Canva
+- DOMAIN-SUFFIX,canva.com
+- DOMAIN-SUFFIX,canva-apps.com
+- DOMAIN-SUFFIX,canvacode.com
+- DOMAIN-SUFFIX,canva.link
+- DOMAIN-SUFFIX,canva.ai
+
+# Image
+- DOMAIN-SUFFIX,iloveimg.com
+- DOMAIN-SUFFIX,photopea.com
+- DOMAIN-SUFFIX,vectorpea.com
+
+# GitHub
+- DOMAIN-SUFFIX,github.com
+- DOMAIN-SUFFIX,github.io
+- DOMAIN-SUFFIX,githubapp.com
+- DOMAIN-SUFFIX,githubassets.com
+- DOMAIN-SUFFIX,githubusercontent.com
+- DOMAIN-SUFFIX,githubcopilot.com
+- DOMAIN-SUFFIX,ghcr.io
+- DOMAIN-SUFFIX,github.dev
+- DOMAIN-SUFFIX,github.blog
+- DOMAIN-SUFFIX,githubstatus.com
+- DOMAIN-SUFFIX,githubnext.com
+- DOMAIN-SUFFIX,github.ai
+- DOMAIN-SUFFIX,gh.io
+- DOMAIN-SUFFIX,git.io
+- DOMAIN-SUFFIX,ghe.com
+- DOMAIN-SUFFIX,githubsupport.com
+- DOMAIN,github-cloud.s3.amazonaws.com
+- DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
+- DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com
+- DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com
+- DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
+- DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
+
+# LinkedIn
+- DOMAIN-SUFFIX,linkedin.com
+- DOMAIN-SUFFIX,linkedin-ei.com
+- DOMAIN-SUFFIX,licdn.com
+- DOMAIN-SUFFIX,lnkd.in
+- DOMAIN-SUFFIX,linkedin.at
+- DOMAIN-SUFFIX,bizographics.com
+- DOMAIN,l-0005.l-msedge.net
+- DOMAIN,e122475.dscg.akamaiedge.net
+- DOMAIN,linkedin.sc.omtrdc.net
+
+# ===== Trade =====
+# VesselFinder
+- DOMAIN-SUFFIX,vesselfinder.com
+- DOMAIN-SUFFIX,vesselfinder.net
+
+# Shipping
+- DOMAIN-SUFFIX,usps.com
+- DOMAIN-SUFFIX,ups.com
+- DOMAIN-SUFFIX,fedex.com
+- DOMAIN-SUFFIX,dhl.com
+- DOMAIN-SUFFIX,5idhl.com
+
 # PayPal
 - DOMAIN-SUFFIX,paypal.com
 - DOMAIN-SUFFIX,paypalobjects.com
@@ -584,3 +428,168 @@ payload:
 - DOMAIN-SUFFIX,braintreepayments.com
 - DOMAIN-SUFFIX,getbraintree.com
 - DOMAIN-SUFFIX,xoom.com
+
+# Carrier
+- DOMAIN-SUFFIX,tello.com
+- DOMAIN-SUFFIX,t-mobile.com
+
+# ===== Social =====
+# WhatsApp
+- DOMAIN-SUFFIX,whatsapp.com
+- DOMAIN-SUFFIX,whatsapp.net
+- DOMAIN-SUFFIX,wa.me
+- DOMAIN-SUFFIX,whatsapp.org
+- DOMAIN-SUFFIX,whatsapp.info
+- DOMAIN-SUFFIX,whatsapp.cc
+- DOMAIN-SUFFIX,whatsappbrand.com
+
+# Telegram
+- DOMAIN-SUFFIX,tdesktop.com
+- DOMAIN-SUFFIX,telegra.ph
+- DOMAIN-SUFFIX,telegram.me
+- DOMAIN-SUFFIX,telegram.org
+- DOMAIN-SUFFIX,telesco.pe
+
+# Twitter
+- DOMAIN-SUFFIX,twitter.com
+- DOMAIN-SUFFIX,t.co
+- DOMAIN-SUFFIX,twimg.com
+- DOMAIN-SUFFIX,twimg.co
+- DOMAIN-SUFFIX,twimg.org
+- DOMAIN-SUFFIX,x.com
+
+# Discord
+- DOMAIN-SUFFIX,discord.co
+- DOMAIN-SUFFIX,discord.com
+- DOMAIN-SUFFIX,discord.gg
+- DOMAIN-SUFFIX,discord.media
+- DOMAIN-SUFFIX,discordapp.com
+- DOMAIN-SUFFIX,discordapp.net
+
+# Reddit
+- DOMAIN-SUFFIX,reddit.com
+- DOMAIN-SUFFIX,redd.it
+- DOMAIN-SUFFIX,redditstatic.com
+- DOMAIN-SUFFIX,redditmedia.com
+- DOMAIN-SUFFIX,redditblog.com
+- DOMAIN-SUFFIX,reddithelp.com
+- DOMAIN-SUFFIX,redditinc.com
+- DOMAIN-SUFFIX,redditmail.com
+- DOMAIN-SUFFIX,redditspace.com
+- DOMAIN-SUFFIX,redditstatus.com
+- DOMAIN-SUFFIX,reddit.app.link
+- DOMAIN-SUFFIX,reddit.map.fastly.net
+
+# ===== Media =====
+# Netflix
+- DOMAIN-SUFFIX,fast.com
+- DOMAIN-SUFFIX,netflix.com
+- DOMAIN-SUFFIX,netflix.net
+- DOMAIN-SUFFIX,netflixdnstest0.com
+- DOMAIN-SUFFIX,netflixdnstest1.com
+- DOMAIN-SUFFIX,netflixdnstest2.com
+- DOMAIN-SUFFIX,netflixdnstest3.com
+- DOMAIN-SUFFIX,netflixdnstest4.com
+- DOMAIN-SUFFIX,netflixdnstest5.com
+- DOMAIN-SUFFIX,netflixdnstest6.com
+- DOMAIN-SUFFIX,netflixdnstest7.com
+- DOMAIN-SUFFIX,netflixdnstest8.com
+- DOMAIN-SUFFIX,netflixdnstest9.com
+- DOMAIN-SUFFIX,nflxext.com
+- DOMAIN-SUFFIX,nflximg.com
+- DOMAIN-SUFFIX,nflximg.net
+- DOMAIN-SUFFIX,nflxso.net
+- DOMAIN-SUFFIX,nflxvideo.net
+- DOMAIN-SUFFIX,netflix.ca
+- DOMAIN-SUFFIX,nflxsearch.net
+- DOMAIN-SUFFIX,netflixdnstest10.com
+- DOMAIN-SUFFIX,netflixtechblog.com
+- DOMAIN-SUFFIX,netflixinvestor.com
+
+# TikTok
+- DOMAIN-SUFFIX,byteoversea.com
+- DOMAIN-SUFFIX,ibytedtos.com
+- DOMAIN-SUFFIX,ipstatp.com
+- DOMAIN-SUFFIX,muscdn.com
+- DOMAIN-SUFFIX,musical.ly
+- DOMAIN-SUFFIX,tik-tokapi.com
+- DOMAIN-SUFFIX,tiktok.com
+- DOMAIN-SUFFIX,tiktokcdn.com
+- DOMAIN-SUFFIX,tiktokv.com
+- DOMAIN-SUFFIX,byteeffect.com
+- DOMAIN-SUFFIX,byteintl.net
+- DOMAIN-SUFFIX,byteperf.com
+- DOMAIN-SUFFIX,bytev.com
+- DOMAIN-SUFFIX,ibyteimg.com
+- DOMAIN-SUFFIX,pangle.io
+- DOMAIN-SUFFIX,sgsnssdk.com
+- DOMAIN-SUFFIX,sstable.com
+- DOMAIN-SUFFIX,ttads.com
+- DOMAIN-SUFFIX,ttapis.com
+- DOMAIN-SUFFIX,ttlivecdn.com
+
+# Podcast
+- DOMAIN-SUFFIX,fusebox.fm
+- DOMAIN-SUFFIX,fireside.fm
+
+# TMDB
+- DOMAIN-SUFFIX,tmdb.com
+- DOMAIN-SUFFIX,tmdb.org
+
+# Pixiv
+- DOMAIN-SUFFIX,pixiv.net
+- DOMAIN-SUFFIX,pximg.net
+- DOMAIN-SUFFIX,fanbox.cc
+
+# ===== Reference =====
+# Wikipedia
+- DOMAIN-SUFFIX,wikimedia.org
+- DOMAIN-SUFFIX,wikipedia.org
+- DOMAIN-SUFFIX,wikibooks.org
+- DOMAIN-SUFFIX,mediawiki.org
+- DOMAIN-SUFFIX,toolforge.org
+- DOMAIN-SUFFIX,w.wiki
+- DOMAIN-SUFFIX,wikidata.org
+- DOMAIN-SUFFIX,wikimediacloud.org
+- DOMAIN-SUFFIX,wikimediafoundation.org
+- DOMAIN-SUFFIX,wikinews.org
+- DOMAIN-SUFFIX,wikiquote.org
+- DOMAIN-SUFFIX,wikisource.org
+- DOMAIN-SUFFIX,wikiversity.org
+- DOMAIN-SUFFIX,wikivoyage.org
+- DOMAIN-SUFFIX,wiktionary.org
+- DOMAIN-SUFFIX,wmcloud.org
+- DOMAIN-SUFFIX,wmflabs.org
+- DOMAIN-SUFFIX,wmfusercontent.org
+
+# Z-Library
+- DOMAIN-SUFFIX,cdn-zlib.sk
+- DOMAIN-SUFFIX,fuckfbi.ru
+
+# Resources
+- DOMAIN-SUFFIX,android.com
+- DOMAIN-SUFFIX,appspot.com
+- DOMAIN-SUFFIX,adobedtm.com
+- DOMAIN-SUFFIX,ampproject.org
+- DOMAIN-SUFFIX,firebaseio.com
+- DOMAIN-SUFFIX,pinimg.com
+
+# ===== Apps =====
+# AdGuard
+- DOMAIN-SUFFIX,adguard.org
+- DOMAIN-SUFFIX,adguard.com
+- DOMAIN-SUFFIX,adguard-dns.com
+- DOMAIN-SUFFIX,adguard-dns.io
+- DOMAIN-SUFFIX,adtidy.org
+
+# Android
+- DOMAIN-SUFFIX,apkmirror.com
+- DOMAIN-SUFFIX,apkpure.com
+- DOMAIN-SUFFIX,androidpolice.com
+- DOMAIN-SUFFIX,modyolo.com
+
+# SDK
+- DOMAIN-SUFFIX,revenuecat.com
+- DOMAIN-SUFFIX,braze.com
+- DOMAIN-SUFFIX,braze-images.com
+- DOMAIN-SUFFIX,optimizely.com
