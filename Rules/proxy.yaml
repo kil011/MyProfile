@@ -154,8 +154,6 @@ payload:
 - DOMAIN-SUFFIX,claudestudio.com
 - DOMAIN-SUFFIX,claudeusercontent.com
 - DOMAIN,servd-anthropic-website.b-cdn.net
-- IP-CIDR,160.79.104.0/21,no-resolve
-- IP-CIDR6,2607:6bc0::/48,no-resolve
 
 # Perplexity
 - DOMAIN-SUFFIX,perplexity.ai
