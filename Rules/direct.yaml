@@ -1,17 +1,25 @@
 payload:
 # My List
 - DOMAIN-SUFFIX,keepcalling.net
-- DOMAIN-SUFFIX,fumamx.com
-- DOMAIN-SUFFIX,ntp.org
-- DOMAIN-SUFFIX,windows.com
-- DOMAIN-SUFFIX,kuaidi.com
-- DOMAIN-SUFFIX,kuaidi100.com
-- DOMAIN-SUFFIX,sonos.com
-- DOMAIN-SUFFIX,263.net
 - DOMAIN-SUFFIX,bzzgoup.com
-- DOMAIN-SUFFIX,kingsoft-office-service.com
 - IP-CIDR,58.213.23.0/21,no-resolve
 - IP-CIDR,54.223.4.220/32,no-resolve
+
+# 263
+- DOMAIN-SUFFIX,263.net
+
+# Fumamx
+- DOMAIN-SUFFIX,fumamx.com
+
+# Kuaidi100
+- DOMAIN-SUFFIX,kuaidi.com
+- DOMAIN-SUFFIX,kuaidi100.com
+
+# Sonos
+- DOMAIN-SUFFIX,sonos.com
+
+# NTP
+- DOMAIN-SUFFIX,ntp.org
 
 # CN
 - DOMAIN-SUFFIX,cn
@@ -512,6 +520,7 @@ payload:
 - DOMAIN-SUFFIX,wps.com
 - DOMAIN-SUFFIX,wpscdn.com
 - DOMAIN-SUFFIX,kingsoft.com
+- DOMAIN-SUFFIX,kingsoft-office-service.com
 
 # Kuaishou
 - DOMAIN-SUFFIX,kuaishou.com
@@ -701,6 +710,7 @@ payload:
 - DOMAIN-SUFFIX,msftconnecttest.com
 - DOMAIN-SUFFIX,msftncsi.com
 - DOMAIN-SUFFIX,windowsupdate.com
+- DOMAIN-SUFFIX,windows.com
 
 # Apple
 - DOMAIN-SUFFIX,apple.com

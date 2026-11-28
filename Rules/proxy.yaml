@@ -1,52 +1,77 @@
 payload:
 # My List
-- DOMAIN-SUFFIX,cloudflare.com
 - DOMAIN-SUFFIX,msisurfaces.com
-- DOMAIN-SUFFIX,jianguoyun.com
-- DOMAIN-SUFFIX,we.tl
-- DOMAIN-SUFFIX,wetransfer.net
-- DOMAIN-SUFFIX,wetransfer.com
-- DOMAIN-SUFFIX,fusebox.fm
-- DOMAIN-SUFFIX,fireside.fm
-- DOMAIN-SUFFIX,crashlytics.com
 - DOMAIN-SUFFIX,ncdn.ec
-- DOMAIN-SUFFIX,adtidy.org
+- DOMAIN-SUFFIX,funletu.com
+- DOMAIN-SUFFIX,yunso.net
+- DOMAIN-SUFFIX,wpengine.com
+
+# Cloudflare
+- DOMAIN-SUFFIX,cloudflare.com
+
+# Apple
 - DOMAIN-SUFFIX,testflight.apple.com
 - DOMAIN-SUFFIX,ess.apple.com
 - DOMAIN-SUFFIX,podcasts.apple.com
 - DOMAIN-SUFFIX,bookkeeper.itunes.apple.com
+
+# Jianguoyun
+- DOMAIN-SUFFIX,jianguoyun.com
+
+# WeTransfer
+- DOMAIN-SUFFIX,we.tl
+- DOMAIN-SUFFIX,wetransfer.net
+- DOMAIN-SUFFIX,wetransfer.com
+
+# Podcast
+- DOMAIN-SUFFIX,fusebox.fm
+- DOMAIN-SUFFIX,fireside.fm
+
+# Carrier
 - DOMAIN-SUFFIX,tello.com
 - DOMAIN-SUFFIX,t-mobile.com
+
+# Adobe
 - DOMAIN-SUFFIX,adobe.com
 - DOMAIN-SUFFIX,adobe.io
-- DOMAIN-SUFFIX,funletu.com
-- DOMAIN-SUFFIX,yunso.net
-- DOMAIN-SUFFIX,vesselfinder.com
-- DOMAIN-SUFFIX,vesselfinder.net
-- DOMAIN-SUFFIX,wpengine.com
-- DOMAIN-SUFFIX,tmdb.com
-- DOMAIN-SUFFIX,tmdb.org
-- DOMAIN-SUFFIX,cdn-zlib.sk
-- DOMAIN-SUFFIX,fuckfbi.ru
-- DOMAIN-SUFFIX,revenuecat.com
-- DOMAIN-SUFFIX,bitwarden.com
-- DOMAIN-SUFFIX,ddgksf2013.top
-- DOMAIN-SUFFIX,touhou.center
-- DOMAIN-SUFFIX,touhou.tel
+
+# AdGuard
 - DOMAIN-SUFFIX,adguard.org
 - DOMAIN-SUFFIX,adguard.com
 - DOMAIN-SUFFIX,adguard-dns.com
 - DOMAIN-SUFFIX,adguard-dns.io
+- DOMAIN-SUFFIX,adtidy.org
+
+# Android
 - DOMAIN-SUFFIX,apkmirror.com
 - DOMAIN-SUFFIX,apkpure.com
 - DOMAIN-SUFFIX,androidpolice.com
 - DOMAIN-SUFFIX,modyolo.com
+
+# Image Tools
 - DOMAIN-SUFFIX,iloveimg.com
-- DOMAIN-SUFFIX,vectorpea.com
 - DOMAIN-SUFFIX,photopea.com
+- DOMAIN-SUFFIX,vectorpea.com
+
+# Z-Library
+- DOMAIN-SUFFIX,cdn-zlib.sk
+- DOMAIN-SUFFIX,fuckfbi.ru
+
+# TMDB
+- DOMAIN-SUFFIX,tmdb.com
+- DOMAIN-SUFFIX,tmdb.org
+
+# VesselFinder
+- DOMAIN-SUFFIX,vesselfinder.com
+- DOMAIN-SUFFIX,vesselfinder.net
+
+# SDK
+- DOMAIN-SUFFIX,revenuecat.com
 - DOMAIN-SUFFIX,braze.com
 - DOMAIN-SUFFIX,braze-images.com
 - DOMAIN-SUFFIX,optimizely.com
+
+# Speedtest
 - DOMAIN-SUFFIX,speedtest.net
 
 # IP Check
@@ -272,6 +297,7 @@ payload:
 - DOMAIN-SUFFIX,yt.be
 - DOMAIN-SUFFIX,notebook.google
 - DOMAIN-SUFFIX,notebooklm.google
+- DOMAIN-SUFFIX,crashlytics.com
 
 # Netflix
 - DOMAIN-SUFFIX,fast.com
