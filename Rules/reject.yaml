@@ -18,6 +18,11 @@ payload:
 - DOMAIN-SUFFIX,woopra.com
 - DOMAIN-SUFFIX,growingio.com
 - DOMAIN-SUFFIX,talkingdata.com
+- DOMAIN-SUFFIX,usefathom.com
+
+# Risk Control
+- DOMAIN-SUFFIX,siftscience.com
+- DOMAIN-SUFFIX,sift.com
 
 # Session Replay
 - DOMAIN-SUFFIX,clarity.ms
