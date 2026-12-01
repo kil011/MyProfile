@@ -20,6 +20,12 @@ payload:
 - DOMAIN-SUFFIX,growingio.com
 - DOMAIN-SUFFIX,talkingdata.com
 - DOMAIN-SUFFIX,usefathom.com
+- DOMAIN-SUFFIX,mparticle.com
+- DOMAIN-SUFFIX,tealiumiq.com
+- DOMAIN-SUFFIX,omtrdc.net
+- DOMAIN-SUFFIX,demdex.net
+- DOMAIN-SUFFIX,2o7.net
+- DOMAIN-SUFFIX,pendo.io
 
 # Risk Control
 - DOMAIN-SUFFIX,siftscience.com
@@ -86,6 +92,7 @@ payload:
 
 # Pixels
 - DOMAIN,px.ads.linkedin.com
+- DOMAIN,snap.licdn.com
 - DOMAIN,ct.pinterest.com
 - DOMAIN,tr.snapchat.com
 - DOMAIN,analytics.yahoo.com
