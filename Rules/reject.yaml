@@ -8,6 +8,7 @@ payload:
 - DOMAIN-SUFFIX,cloudflareinsights.com
 - DOMAIN-SUFFIX,google-analytics.com
 - DOMAIN-SUFFIX,app-measurement.com
+- DOMAIN-SUFFIX,app-analytics-services.com
 - DOMAIN-SUFFIX,statcounter.com
 - DOMAIN-SUFFIX,chartbeat.com
 - DOMAIN-SUFFIX,chartbeat.net
