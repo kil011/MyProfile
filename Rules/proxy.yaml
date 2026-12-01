@@ -84,6 +84,10 @@ payload:
 # Cloudflare
 - DOMAIN-SUFFIX,cloudflare.com
 
+# Proxy Provider
+- DOMAIN-SUFFIX,tagss.pro
+- DOMAIN-SUFFIX,touhou.tel
+
 # ===== AI =====
 # AI General
 - DOMAIN-SUFFIX,static.cloudflareinsights.com
