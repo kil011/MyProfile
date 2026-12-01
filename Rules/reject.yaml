@@ -26,6 +26,7 @@ payload:
 - DOMAIN-SUFFIX,demdex.net
 - DOMAIN-SUFFIX,2o7.net
 - DOMAIN-SUFFIX,pendo.io
+- DOMAIN-SUFFIX,flurry.com
 
 # Risk Control
 - DOMAIN-SUFFIX,siftscience.com
@@ -89,6 +90,7 @@ payload:
 - DOMAIN-SUFFIX,amazon-adsystem.com
 - DOMAIN-SUFFIX,criteo.net
 - DOMAIN-SUFFIX,outbrainimg.com
+- DOMAIN-SUFFIX,moatads.com
 
 # Pixels
 - DOMAIN,px.ads.linkedin.com
