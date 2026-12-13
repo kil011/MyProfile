@@ -173,9 +173,6 @@ payload:
 - DOMAIN-SUFFIX,sony.com
 - DOMAIN-SUFFIX,sonyentertainmentnetwork.com
 
-# Sonos
-- DOMAIN-SUFFIX,sonos.com
-
 # ===== Finance =====
 # Carrier
 - DOMAIN-SUFFIX,chinamobile.com

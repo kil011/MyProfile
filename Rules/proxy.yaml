@@ -594,6 +594,9 @@ payload:
 - DOMAIN-SUFFIX,androidpolice.com
 - DOMAIN-SUFFIX,modyolo.com
 
+# Sonos
+- DOMAIN-SUFFIX,sonos.com
+
 # SDK
 - DOMAIN-SUFFIX,revenuecat.com
 - DOMAIN-SUFFIX,braze.com
