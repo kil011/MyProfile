@@ -115,7 +115,6 @@ payload:
 
 # Adobe
 - DOMAIN-SUFFIX,adobegenuine.com
-- DOMAIN-SUFFIX,adobelogin.com
 - DOMAIN-SUFFIX,adobecc.com
 - DOMAIN-SUFFIX,adobeccstatic.com
 - DOMAIN,lmlicensing.adobe.com
