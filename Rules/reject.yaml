@@ -117,6 +117,8 @@ payload:
 - DOMAIN-SUFFIX,adobegenuine.com
 - DOMAIN-SUFFIX,adobecc.com
 - DOMAIN-SUFFIX,adobeccstatic.com
+- DOMAIN-SUFFIX,prod.cloud.adobe.io
+- DOMAIN,genuine.adobe.com
 - DOMAIN,lmlicensing.adobe.com
 - DOMAIN,lm.licenses.adobe.com
 - DOMAIN,na1r.services.adobe.com
@@ -142,5 +144,12 @@ payload:
 - DOMAIN,adobe-dns-2.adobe.com
 - DOMAIN,adobe-dns-3.adobe.com
 - DOMAIN,cc-api-data.adobe.io
+- DOMAIN,lcs-cops.adobe.io
+- DOMAIN,lcs-robs.adobe.io
+- DOMAIN,lcs-entitlement.adobe.io
+- DOMAIN,lcs-ulecs.adobe.io
+- DOMAIN-SUFFIX,adobestats.io
 - DOMAIN-SUFFIX,adobedtm.com
 - DOMAIN-SUFFIX,everesttech.net
+- DOMAIN-SUFFIX,omtrdc.net
+- DOMAIN-SUFFIX,demdex.net
