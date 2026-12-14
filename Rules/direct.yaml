@@ -122,7 +122,6 @@ payload:
 - DOMAIN-SUFFIX,msftncsi.com
 - DOMAIN-SUFFIX,windowsupdate.com
 - DOMAIN-SUFFIX,windows.com
-- DOMAIN-SUFFIX,www.bing.com
 
 # Huawei
 - DOMAIN-SUFFIX,dbankcdn.com
