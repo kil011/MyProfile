@@ -4,8 +4,6 @@ payload:
 - DOMAIN-SUFFIX,bzzgoup.com
 - DOMAIN-SUFFIX,mjsj.top
 - DOMAIN-SUFFIX,gdzhimou.com
-- IP-CIDR,58.213.23.0/21,no-resolve
-- IP-CIDR,54.223.4.220/32,no-resolve
 
 # ===== Network =====
 # LAN
