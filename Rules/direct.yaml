@@ -2,6 +2,8 @@ payload:
 # My List
 - DOMAIN-SUFFIX,keepcalling.net
 - DOMAIN-SUFFIX,bzzgoup.com
+- DOMAIN-SUFFIX,mjsj.top
+- DOMAIN-SUFFIX,gdzhimou.com
 - IP-CIDR,58.213.23.0/21,no-resolve
 - IP-CIDR,54.223.4.220/32,no-resolve
 
@@ -120,6 +122,7 @@ payload:
 - DOMAIN-SUFFIX,msftncsi.com
 - DOMAIN-SUFFIX,windowsupdate.com
 - DOMAIN-SUFFIX,windows.com
+- DOMAIN-SUFFIX,www.bing.com
 
 # Huawei
 - DOMAIN-SUFFIX,dbankcdn.com
@@ -226,6 +229,7 @@ payload:
 # Tencent
 - DOMAIN-SUFFIX,foxmail.com
 - DOMAIN-SUFFIX,gtimg.com
+- DOMAIN-SUFFIX,y.gtimg.cn
 - DOMAIN-SUFFIX,idqqimg.com
 - DOMAIN-SUFFIX,igamecj.com
 - DOMAIN-SUFFIX,myapp.com
@@ -344,6 +348,10 @@ payload:
 - DOMAIN-SUFFIX,zjcdn.com
 - DOMAIN-SUFFIX,byteimg.com
 - DOMAIN-SUFFIX,volces.com
+- DOMAIN-SUFFIX,bytevcloud.com
+- DOMAIN-SUFFIX,bytecdn.cn
+- DOMAIN-SUFFIX,hongguoduanju.com
+- DOMAIN-SUFFIX,api.qishui.com
 - DOMAIN-SUFFIX,volccdn.com
 - DOMAIN-SUFFIX,feishu.net
 - DOMAIN-SUFFIX,feishucdn.com
@@ -615,10 +623,20 @@ payload:
 - DOMAIN-SUFFIX,yuewen.com
 - DOMAIN-SUFFIX,hongxiu.com
 - DOMAIN-SUFFIX,17k.com
+- DOMAIN-SUFFIX,fqnovel.com
+- DOMAIN-SUFFIX,fqnovelpic.com
+- DOMAIN-SUFFIX,fqnovelvod.com
+- DOMAIN-SUFFIX,fqnovelstatic.com
+- DOMAIN-SUFFIX,qznovelvod.com
 
 # ===== Media =====
 # Bilibili
 - DOMAIN,upos-hz-mirrorakam.akamaized.net
+- DOMAIN-SUFFIX,szbdyd.com
+- DOMAIN-SUFFIX,bsb.mugendaimewtype.com
+- DOMAIN-SUFFIX,bsb.prts.cc
+- DOMAIN-SUFFIX,edge.mountaintoys.cn
+- DOMAIN-SUFFIX,mcdn.nasvideo.cn
 - DOMAIN-SUFFIX,acg.tv
 - DOMAIN-SUFFIX,acgvideo.com
 - DOMAIN-SUFFIX,b23.tv
