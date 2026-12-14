@@ -347,9 +347,6 @@ payload:
 - DOMAIN-SUFFIX,zjcdn.com
 - DOMAIN-SUFFIX,byteimg.com
 - DOMAIN-SUFFIX,volces.com
-- DOMAIN-SUFFIX,bytevcloud.com
-- DOMAIN-SUFFIX,bytecdn.cn
-- DOMAIN-SUFFIX,hongguoduanju.com
 - DOMAIN-SUFFIX,api.qishui.com
 - DOMAIN-SUFFIX,volccdn.com
 - DOMAIN-SUFFIX,feishu.net
@@ -622,11 +619,6 @@ payload:
 - DOMAIN-SUFFIX,yuewen.com
 - DOMAIN-SUFFIX,hongxiu.com
 - DOMAIN-SUFFIX,17k.com
-- DOMAIN-SUFFIX,fqnovel.com
-- DOMAIN-SUFFIX,fqnovelpic.com
-- DOMAIN-SUFFIX,fqnovelvod.com
-- DOMAIN-SUFFIX,fqnovelstatic.com
-- DOMAIN-SUFFIX,qznovelvod.com
 
 # ===== Media =====
 # Bilibili
