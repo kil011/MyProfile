@@ -352,9 +352,6 @@ payload:
 - DOMAIN-SUFFIX,getdropbox.com
 - DOMAIN-SUFFIX,db.tt
 
-# Jianguoyun
-- DOMAIN-SUFFIX,jianguoyun.com
-
 # WeTransfer
 - DOMAIN-SUFFIX,we.tl
 - DOMAIN-SUFFIX,wetransfer.net
