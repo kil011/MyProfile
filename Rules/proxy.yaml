@@ -246,13 +246,6 @@ payload:
 - DOMAIN-SUFFIX,onenote.com
 - DOMAIN-SUFFIX,onenote.net
 
-# Microsoft - Xbox
-- DOMAIN-SUFFIX,xbox.com
-- DOMAIN-SUFFIX,xboxlive.com
-- DOMAIN-SUFFIX,xboxservices.com
-- DOMAIN-SUFFIX,xboxab.com
-- DOMAIN-SUFFIX,gamepass.com
-
 # Microsoft - Azure
 - DOMAIN-SUFFIX,azure.com
 - DOMAIN-SUFFIX,azure.net
