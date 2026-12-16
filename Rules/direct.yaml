@@ -120,6 +120,19 @@ payload:
 - DOMAIN-SUFFIX,msftncsi.com
 - DOMAIN-SUFFIX,windowsupdate.com
 - DOMAIN-SUFFIX,windows.com
+- DOMAIN-SUFFIX,microsoft.com
+- DOMAIN-SUFFIX,s-microsoft.com
+- DOMAIN-SUFFIX,onestore.ms
+- DOMAIN-SUFFIX,msft.net
+- DOMAIN-SUFFIX,sfx.ms
+- DOMAIN-SUFFIX,msecnd.net
+- DOMAIN-SUFFIX,aspnetcdn.com
+- DOMAIN-SUFFIX,gfx.ms
+- DOMAIN-SUFFIX,msedge.net
+- DOMAIN-SUFFIX,msn.com
+- DOMAIN-SUFFIX,virtualearth.net
+- DOMAIN-SUFFIX,visualstudio.com
+- DOMAIN-SUFFIX,windows-ppe.net
 
 # Huawei
 - DOMAIN-SUFFIX,dbankcdn.com

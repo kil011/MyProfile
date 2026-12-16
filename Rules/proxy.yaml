@@ -191,73 +191,80 @@ payload:
 - DOMAIN-SUFFIX,notebooklm.google
 - DOMAIN-SUFFIX,crashlytics.com
 
-# Microsoft
-- DOMAIN-SUFFIX,aadrm.com
-- DOMAIN-SUFFIX,acompli.com
-- DOMAIN-SUFFIX,acompli.net
-- DOMAIN-SUFFIX,aka.ms
-- DOMAIN-SUFFIX,akadns.net
-- DOMAIN-SUFFIX,aspnetcdn.com
-- DOMAIN-SUFFIX,assets-yammer.com
-- DOMAIN-SUFFIX,azure.com
-- DOMAIN-SUFFIX,azure.net
-- DOMAIN-SUFFIX,azureiotcentral.com
-- DOMAIN-SUFFIX,azurerms.com
-- DOMAIN-SUFFIX,bing.com
-- DOMAIN-SUFFIX,bing.net
-- DOMAIN-SUFFIX,bingapis.com
-- DOMAIN-SUFFIX,cloudapp.net
-- DOMAIN-SUFFIX,cloudappsecurity.com
-- DOMAIN-SUFFIX,gfx.ms
-- DOMAIN-SUFFIX,hotmail.com
-- DOMAIN-SUFFIX,live.com
-- DOMAIN-SUFFIX,live.net
-- DOMAIN-SUFFIX,lync.com
-- DOMAIN-SUFFIX,microsoft.com
-- DOMAIN-SUFFIX,msappproxy.net
+# Microsoft - Auth
+- DOMAIN-SUFFIX,microsoftonline.com
+- DOMAIN-SUFFIX,microsoftazuread-sso.com
 - DOMAIN-SUFFIX,msauth.net
 - DOMAIN-SUFFIX,msauthimages.net
-- DOMAIN-SUFFIX,msecnd.net
-- DOMAIN-SUFFIX,msedge.net
-- DOMAIN-SUFFIX,msft.net
 - DOMAIN-SUFFIX,msftauth.net
 - DOMAIN-SUFFIX,msftauthimages.net
 - DOMAIN-SUFFIX,msftidentity.com
 - DOMAIN-SUFFIX,msidentity.com
-- DOMAIN-SUFFIX,msn.com
-- DOMAIN-SUFFIX,msocdn.com
-- DOMAIN-SUFFIX,mstea.ms
-- DOMAIN-SUFFIX,o365weve.com
-- DOMAIN-SUFFIX,oaspapps.com
+- DOMAIN-SUFFIX,aadrm.com
+- DOMAIN-SUFFIX,phonefactor.net
+- DOMAIN-SUFFIX,account.microsoft.com
+- DOMAIN-SUFFIX,live.com
+- DOMAIN-SUFFIX,live.net
+
+# Microsoft - Office & Outlook
+- DOMAIN-SUFFIX,cloud.microsoft
 - DOMAIN-SUFFIX,office.com
 - DOMAIN-SUFFIX,office.net
 - DOMAIN-SUFFIX,office365.com
 - DOMAIN-SUFFIX,officeppe.net
-- DOMAIN-SUFFIX,onedrive.com
-- DOMAIN-SUFFIX,onenote.com
-- DOMAIN-SUFFIX,onenote.net
-- DOMAIN-SUFFIX,onestore.ms
+- DOMAIN-SUFFIX,o365weve.com
+- DOMAIN-SUFFIX,oaspapps.com
+- DOMAIN-SUFFIX,msocdn.com
 - DOMAIN-SUFFIX,outlook.com
 - DOMAIN-SUFFIX,outlookmobile.com
-- DOMAIN-SUFFIX,phonefactor.net
-- DOMAIN-SUFFIX,sfx.ms
+- DOMAIN-SUFFIX,hotmail.com
+- DOMAIN-SUFFIX,acompli.com
+- DOMAIN-SUFFIX,acompli.net
+
+# Microsoft - Teams
+- DOMAIN-SUFFIX,teams.microsoft.com
+- DOMAIN-SUFFIX,mstea.ms
+- DOMAIN-SUFFIX,lync.com
+- DOMAIN-SUFFIX,skype.com
+- DOMAIN-SUFFIX,skypeassets.com
+- DOMAIN-SUFFIX,staffhub.ms
+
+# Microsoft - Bing & Copilot
+- DOMAIN-SUFFIX,bing.com
+- DOMAIN-SUFFIX,bing.net
+- DOMAIN-SUFFIX,bingapis.com
+- DOMAIN-SUFFIX,copilot.microsoft.com
+
+# Microsoft - OneDrive & SharePoint & OneNote
+- DOMAIN-SUFFIX,onedrive.com
+- DOMAIN-SUFFIX,1drv.ms
+- DOMAIN-SUFFIX,1drv.com
+- DOMAIN-SUFFIX,microsoftpersonalcontent.com
+- DOMAIN-SUFFIX,svc.ms
 - DOMAIN-SUFFIX,sharepoint.com
 - DOMAIN-SUFFIX,sharepointonline.com
-- DOMAIN-SUFFIX,staffhub.ms
-- DOMAIN-SUFFIX,svc.ms
-- DOMAIN-SUFFIX,sway-cdn.com
-- DOMAIN-SUFFIX,sway-extensions.com
-- DOMAIN-SUFFIX,sway.com
-- DOMAIN-SUFFIX,trafficmanager.net
-- DOMAIN-SUFFIX,virtualearth.net
-- DOMAIN-SUFFIX,visualstudio.com
-- DOMAIN-SUFFIX,windows-ppe.net
-- DOMAIN-SUFFIX,windows.net
+- DOMAIN-SUFFIX,onenote.com
+- DOMAIN-SUFFIX,onenote.net
+
+# Microsoft - Xbox
+- DOMAIN-SUFFIX,xbox.com
+- DOMAIN-SUFFIX,xboxlive.com
+- DOMAIN-SUFFIX,xboxservices.com
+- DOMAIN-SUFFIX,xboxab.com
+- DOMAIN-SUFFIX,gamepass.com
+
+# Microsoft - Azure
+- DOMAIN-SUFFIX,azure.com
+- DOMAIN-SUFFIX,azure.net
+- DOMAIN-SUFFIX,azureiotcentral.com
+- DOMAIN-SUFFIX,azurerms.com
 - DOMAIN-SUFFIX,windowsazure.com
-- DOMAIN-SUFFIX,yammer.com
-- DOMAIN-SUFFIX,yammerusercontent.com
-- DOMAIN-SUFFIX,microsoftazuread-sso.com
-- DOMAIN-SUFFIX,microsoftonline.com
+- DOMAIN-SUFFIX,windows.net
+- DOMAIN-SUFFIX,cloudapp.net
+- DOMAIN-SUFFIX,cloudappsecurity.com
+- DOMAIN-SUFFIX,msappproxy.net
+- DOMAIN-SUFFIX,azurewebsites.net
+- DOMAIN-SUFFIX,azure-api.net
 
 # Apple
 - DOMAIN-SUFFIX,testflight.apple.com
