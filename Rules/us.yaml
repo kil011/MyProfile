@@ -10,6 +10,16 @@ payload:
 - DOMAIN-SUFFIX,bjs.com
 - DOMAIN-SUFFIX,dollargeneral.com
 
+# Amazon
+- DOMAIN-SUFFIX,amazon.com
+- DOMAIN-SUFFIX,amazon.ca
+- DOMAIN-SUFFIX,amzn.com
+- DOMAIN-SUFFIX,amzn.to
+- DOMAIN-SUFFIX,media-amazon.com
+- DOMAIN-SUFFIX,ssl-images-amazon.com
+- DOMAIN-SUFFIX,images-amazon.com
+- DOMAIN-SUFFIX,amazonpay.com
+
 # Gemini Notebook
 - DOMAIN-SUFFIX,notebook.google
 - DOMAIN-SUFFIX,notebook.google.com
