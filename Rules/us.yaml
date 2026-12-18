@@ -29,6 +29,23 @@ payload:
 - DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
 - DOMAIN-SUFFIX,notebooklm-pa.googleapis.com
 
+# AI General
+- DOMAIN-SUFFIX,static.cloudflareinsights.com
+- DOMAIN-SUFFIX,algolia.net
+- DOMAIN-SUFFIX,auth0.com
+- DOMAIN-SUFFIX,arkoselabs.com
+- DOMAIN-SUFFIX,featuregates.org
+- DOMAIN-SUFFIX,intercom.io
+- DOMAIN-SUFFIX,intercomcdn.com
+- DOMAIN-SUFFIX,launchdarkly.com
+- DOMAIN-SUFFIX,stripe.com
+- DOMAIN-SUFFIX,stripe.network
+- DOMAIN-SUFFIX,hcaptcha.com
+- DOMAIN-SUFFIX,statsig.com
+- DOMAIN-SUFFIX,statsigapi.net
+- DOMAIN-SUFFIX,featureassets.org
+- DOMAIN-SUFFIX,prodregistryv2.org
+
 # OpenAI
 - DOMAIN-SUFFIX,chat.com
 - DOMAIN-SUFFIX,chatgpt.com
