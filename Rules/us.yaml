@@ -103,3 +103,76 @@ payload:
 - DOMAIN-SUFFIX,getbraintree.com
 - DOMAIN-SUFFIX,xoom.com
 - DOMAIN,venmo.s3.amazonaws.com
+
+# ===== Media =====
+# Netflix
+- DOMAIN-SUFFIX,fast.com
+- DOMAIN-SUFFIX,netflix.com
+- DOMAIN-SUFFIX,netflix.net
+- DOMAIN-SUFFIX,netflixdnstest0.com
+- DOMAIN-SUFFIX,netflixdnstest1.com
+- DOMAIN-SUFFIX,netflixdnstest2.com
+- DOMAIN-SUFFIX,netflixdnstest3.com
+- DOMAIN-SUFFIX,netflixdnstest4.com
+- DOMAIN-SUFFIX,netflixdnstest5.com
+- DOMAIN-SUFFIX,netflixdnstest6.com
+- DOMAIN-SUFFIX,netflixdnstest7.com
+- DOMAIN-SUFFIX,netflixdnstest8.com
+- DOMAIN-SUFFIX,netflixdnstest9.com
+- DOMAIN-SUFFIX,nflxext.com
+- DOMAIN-SUFFIX,nflximg.com
+- DOMAIN-SUFFIX,nflximg.net
+- DOMAIN-SUFFIX,nflxso.net
+- DOMAIN-SUFFIX,nflxvideo.net
+- DOMAIN-SUFFIX,netflix.ca
+- DOMAIN-SUFFIX,nflxsearch.net
+- DOMAIN-SUFFIX,netflixdnstest10.com
+- DOMAIN-SUFFIX,netflixtechblog.com
+- DOMAIN-SUFFIX,netflixinvestor.com
+
+# Disney+
+- DOMAIN-SUFFIX,disneyplus.com
+- DOMAIN-SUFFIX,disney-plus.net
+- DOMAIN-SUFFIX,disneystreaming.com
+- DOMAIN-SUFFIX,dssott.com
+- DOMAIN-SUFFIX,bamgrid.com
+
+# Twitch
+- DOMAIN-SUFFIX,twitch.tv
+- DOMAIN-SUFFIX,twitchcdn.net
+- DOMAIN-SUFFIX,twitchsvc.net
+- DOMAIN-SUFFIX,ttvnw.net
+- DOMAIN-SUFFIX,jtvnw.net
+- DOMAIN-SUFFIX,ext-twitch.tv
+
+# Spotify
+- DOMAIN-SUFFIX,spotify.com
+- DOMAIN-SUFFIX,spotifycdn.com
+- DOMAIN-SUFFIX,spotifycdn.net
+- DOMAIN-SUFFIX,scdn.co
+- DOMAIN-SUFFIX,pscdn.co
+- DOMAIN-SUFFIX,spoti.fi
+
+# TikTok
+- DOMAIN-SUFFIX,byteoversea.com
+- DOMAIN-SUFFIX,ibytedtos.com
+- DOMAIN-SUFFIX,ipstatp.com
+- DOMAIN-SUFFIX,muscdn.com
+- DOMAIN-SUFFIX,musical.ly
+- DOMAIN-SUFFIX,tik-tokapi.com
+- DOMAIN-SUFFIX,tiktok.com
+- DOMAIN-SUFFIX,tiktokcdn.com
+- DOMAIN-SUFFIX,tiktokv.com
+- DOMAIN-SUFFIX,byteeffect.com
+- DOMAIN-SUFFIX,byteintl.net
+- DOMAIN-SUFFIX,byteperf.com
+- DOMAIN-SUFFIX,bytev.com
+- DOMAIN-SUFFIX,ibyteimg.com
+- DOMAIN-SUFFIX,pangle.io
+- DOMAIN-SUFFIX,sgsnssdk.com
+- DOMAIN-SUFFIX,sstable.com
+- DOMAIN-SUFFIX,ttads.com
+- DOMAIN-SUFFIX,ttapis.com
+- DOMAIN-SUFFIX,ttlivecdn.com
+- DOMAIN-SUFFIX,tiktokcdn-us.com
+- DOMAIN-SUFFIX,ttwstatic.com
