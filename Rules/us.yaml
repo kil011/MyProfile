@@ -1,4 +1,5 @@
 payload:
+# ===== Shopping =====
 # Retail
 - DOMAIN-SUFFIX,homedepot.com
 - DOMAIN-SUFFIX,homedepot.ca
@@ -19,6 +20,21 @@ payload:
 - DOMAIN-SUFFIX,ssl-images-amazon.com
 - DOMAIN-SUFFIX,images-amazon.com
 - DOMAIN-SUFFIX,amazonpay.com
+
+# PayPal
+- DOMAIN-SUFFIX,paypal.com
+- DOMAIN-SUFFIX,paypalobjects.com
+- DOMAIN-SUFFIX,paypal.me
+- DOMAIN-SUFFIX,paypalcredit.com
+- DOMAIN-SUFFIX,paypalcorp.com
+- DOMAIN-SUFFIX,paypalbeacon.com
+- DOMAIN-SUFFIX,pypl.com
+- DOMAIN-SUFFIX,venmo.com
+- DOMAIN-SUFFIX,braintreegateway.com
+- DOMAIN-SUFFIX,braintreepayments.com
+- DOMAIN-SUFFIX,getbraintree.com
+- DOMAIN-SUFFIX,xoom.com
+- DOMAIN,venmo.s3.amazonaws.com
 
 # ===== AI =====
 # Gemini Notebook
@@ -89,21 +105,6 @@ payload:
 - DOMAIN-SUFFIX,claudestudio.com
 - DOMAIN-SUFFIX,claudeusercontent.com
 - DOMAIN,servd-anthropic-website.b-cdn.net
-
-# PayPal
-- DOMAIN-SUFFIX,paypal.com
-- DOMAIN-SUFFIX,paypalobjects.com
-- DOMAIN-SUFFIX,paypal.me
-- DOMAIN-SUFFIX,paypalcredit.com
-- DOMAIN-SUFFIX,paypalcorp.com
-- DOMAIN-SUFFIX,paypalbeacon.com
-- DOMAIN-SUFFIX,pypl.com
-- DOMAIN-SUFFIX,venmo.com
-- DOMAIN-SUFFIX,braintreegateway.com
-- DOMAIN-SUFFIX,braintreepayments.com
-- DOMAIN-SUFFIX,getbraintree.com
-- DOMAIN-SUFFIX,xoom.com
-- DOMAIN,venmo.s3.amazonaws.com
 
 # ===== Media =====
 # Netflix
