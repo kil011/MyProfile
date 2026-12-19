@@ -510,6 +510,20 @@ payload:
 - DOMAIN-SUFFIX,netflixtechblog.com
 - DOMAIN-SUFFIX,netflixinvestor.com
 
+# Prime Video
+- DOMAIN-SUFFIX,primevideo.com
+- DOMAIN-SUFFIX,amazonvideo.com
+- DOMAIN-SUFFIX,aiv-cdn.net
+- DOMAIN-SUFFIX,aiv-delivery.net
+- DOMAIN-SUFFIX,pv-cdn.net
+- DOMAIN,avodmp4s3ww-a.akamaihd.net
+- DOMAIN,d1v5ir2lpwr8os.cloudfront.net
+- DOMAIN,d22qjgkvxw22r6.cloudfront.net
+- DOMAIN,d25xi40x97liuc.cloudfront.net
+- DOMAIN,d27xxe7juh1us6.cloudfront.net
+- DOMAIN,dmqdd6hw24ucf.cloudfront.net
+- DOMAIN-KEYWORD,avoddashs
+
 # TikTok
 - DOMAIN-SUFFIX,byteoversea.com
 - DOMAIN-SUFFIX,ibytedtos.com

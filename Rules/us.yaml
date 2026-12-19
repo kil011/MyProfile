@@ -20,6 +20,7 @@ payload:
 - DOMAIN-SUFFIX,images-amazon.com
 - DOMAIN-SUFFIX,amazonpay.com
 
+# ===== AI =====
 # Gemini Notebook
 - DOMAIN-SUFFIX,notebook.google
 - DOMAIN-SUFFIX,notebook.google.com
@@ -129,6 +130,20 @@ payload:
 - DOMAIN-SUFFIX,netflixdnstest10.com
 - DOMAIN-SUFFIX,netflixtechblog.com
 - DOMAIN-SUFFIX,netflixinvestor.com
+
+# Prime Video
+- DOMAIN-SUFFIX,primevideo.com
+- DOMAIN-SUFFIX,amazonvideo.com
+- DOMAIN-SUFFIX,aiv-cdn.net
+- DOMAIN-SUFFIX,aiv-delivery.net
+- DOMAIN-SUFFIX,pv-cdn.net
+- DOMAIN,avodmp4s3ww-a.akamaihd.net
+- DOMAIN,d1v5ir2lpwr8os.cloudfront.net
+- DOMAIN,d22qjgkvxw22r6.cloudfront.net
+- DOMAIN,d25xi40x97liuc.cloudfront.net
+- DOMAIN,d27xxe7juh1us6.cloudfront.net
+- DOMAIN,dmqdd6hw24ucf.cloudfront.net
+- DOMAIN-KEYWORD,avoddashs
 
 # Disney+
 - DOMAIN-SUFFIX,disneyplus.com
