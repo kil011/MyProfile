@@ -350,15 +350,6 @@ payload:
 - DOMAIN-SUFFIX,wetransfer.net
 - DOMAIN-SUFFIX,wetransfer.com
 
-# Adobe
-- DOMAIN-SUFFIX,adobe.com
-- DOMAIN-SUFFIX,adobe.io
-- DOMAIN-SUFFIX,adobelogin.com
-- DOMAIN-SUFFIX,acrobat.com
-- DOMAIN-SUFFIX,typekit.com
-- DOMAIN-SUFFIX,typekit.net
-- DOMAIN-SUFFIX,behance.net
-
 # Canva
 - DOMAIN-SUFFIX,canva.com
 - DOMAIN-SUFFIX,canva-apps.com
