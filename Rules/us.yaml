@@ -106,6 +106,13 @@ payload:
 - DOMAIN-SUFFIX,claudeusercontent.com
 - DOMAIN,servd-anthropic-website.b-cdn.net
 
+# Perplexity
+- DOMAIN-SUFFIX,perplexity.ai
+- DOMAIN-SUFFIX,perplexity.com
+- DOMAIN-SUFFIX,pplx.ai
+- DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
+- DOMAIN,pplx-res.cloudinary.com
+
 # ===== Media =====
 # Netflix
 - DOMAIN-SUFFIX,fast.com
