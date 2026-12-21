@@ -106,7 +106,6 @@ payload:
 - DOMAIN-SUFFIX,claudeusercontent.com
 - DOMAIN,servd-anthropic-website.b-cdn.net
 - DOMAIN-SUFFIX,datadog.pool.ntp.org
-- DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
 
 # Perplexity
 - DOMAIN-SUFFIX,perplexity.ai
