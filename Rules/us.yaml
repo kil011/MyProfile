@@ -105,7 +105,6 @@ payload:
 - DOMAIN-SUFFIX,claudestudio.com
 - DOMAIN-SUFFIX,claudeusercontent.com
 - DOMAIN,servd-anthropic-website.b-cdn.net
-- DOMAIN-SUFFIX,datadog.pool.ntp.org
 
 # Perplexity
 - DOMAIN-SUFFIX,perplexity.ai
