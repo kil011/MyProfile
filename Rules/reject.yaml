@@ -55,7 +55,6 @@ payload:
 # Error Monitoring
 - DOMAIN-SUFFIX,sentry.io
 - DOMAIN-SUFFIX,datadoghq.com
-- DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
 - DOMAIN-SUFFIX,nr-data.net
 - DOMAIN-SUFFIX,bugsnag.com
 - DOMAIN-SUFFIX,crashlytics.com
