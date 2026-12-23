@@ -28,10 +28,6 @@ payload:
 - DOMAIN-SUFFIX,pendo.io
 - DOMAIN-SUFFIX,flurry.com
 
-# Risk Control
-- DOMAIN-SUFFIX,siftscience.com
-- DOMAIN-SUFFIX,sift.com
-
 # Session Replay
 - DOMAIN-SUFFIX,clarity.ms
 - DOMAIN-SUFFIX,hotjar.com
@@ -60,7 +56,6 @@ payload:
 - DOMAIN-SUFFIX,crashlytics.com
 - DOMAIN-SUFFIX,browser-intake-datadoghq.com
 - DOMAIN-SUFFIX,browser-intake-us3-datadoghq.com
-- DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
 - DOMAIN-SUFFIX,browser-intake-datadoghq.eu
 - DOMAIN-SUFFIX,datadoghq.eu
 - DOMAIN-SUFFIX,datadoghq-browser-agent.com
