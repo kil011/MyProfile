@@ -65,10 +65,34 @@ payload:
 - DOMAIN-SUFFIX,claudepages.dev
 - DOMAIN-SUFFIX,claudestudio.com
 - DOMAIN-SUFFIX,claudeusercontent.com
-- DOMAIN,servd-anthropic-website.b-cdn.net
+- DOMAIN-SUFFIX,hcaptcha.com
+- DOMAIN-SUFFIX,intercom-messenger.com
+- DOMAIN-SUFFIX,intercom.io
+- DOMAIN-SUFFIX,intercomassets.com
+- DOMAIN-SUFFIX,intercomcdn.com
 - DOMAIN-SUFFIX,siftscience.com
+- DOMAIN-SUFFIX,statsigapi.net
+- DOMAIN-SUFFIX,withpersona.com
+- DOMAIN-SUFFIX,yoti.com
+- DOMAIN,anthropic-com.ghost.io
+- DOMAIN,anthropic.auth0.com
+- DOMAIN,anthropic.com.cdn.cloudflare.net
+- DOMAIN,browser-intake-us5-datadoghq.com
+- DOMAIN,cdn.usefathom.com
+- DOMAIN,challenges.cloudflare.com
+- DOMAIN,fcmtoken.googleapis.com
+- DOMAIN,r.stripe.com
+- DOMAIN,servd-anthropic-website.b-cdn.net
+- DOMAIN,us.sentry.io
+- DOMAIN,us5.datadoghq.com
+- IP-CIDR,34.8.0.0/16,no-resolve
+- IP-CIDR,160.79.104.0/21,no-resolve
+- IP-CIDR,153.61.208.0/20,no-resolve
+- IP-CIDR,153.61.224.0/22,no-resolve
+
+# ===== Shared Services =====
+# Risk Management
 - DOMAIN-SUFFIX,sift.com
-- DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
 
 # ===== Media =====
 # Netflix
