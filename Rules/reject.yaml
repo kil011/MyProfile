@@ -28,6 +28,9 @@ payload:
 - DOMAIN-SUFFIX,pendo.io
 - DOMAIN-SUFFIX,flurry.com
 
+# Risk Management
+- DOMAIN-SUFFIX,sift.com
+
 # Session Replay
 - DOMAIN-SUFFIX,clarity.ms
 - DOMAIN-SUFFIX,hotjar.com
