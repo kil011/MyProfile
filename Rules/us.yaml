@@ -90,10 +90,6 @@ payload:
 - IP-CIDR,153.61.208.0/20,no-resolve
 - IP-CIDR,153.61.224.0/22,no-resolve
 
-# ===== Shared Services =====
-# Risk Management
-- DOMAIN-SUFFIX,sift.com
-
 # ===== Media =====
 # Netflix
 - DOMAIN-SUFFIX,fast.com
