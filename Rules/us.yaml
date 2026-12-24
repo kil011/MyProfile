@@ -75,7 +75,6 @@ payload:
 - DOMAIN,anthropic.auth0.com
 - DOMAIN,anthropic.com.cdn.cloudflare.net
 - DOMAIN,browser-intake-us5-datadoghq.com
-- DOMAIN,cdn.usefathom.com
 #- DOMAIN,challenges.cloudflare.com
 - DOMAIN,fcmtoken.googleapis.com
 - DOMAIN,r.stripe.com
