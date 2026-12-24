@@ -52,7 +52,6 @@ payload:
 - DOMAIN-SUFFIX,quantummetric.com
 
 # Error Monitoring
-- DOMAIN-SUFFIX,sentry.io
 - DOMAIN-SUFFIX,nr-data.net
 - DOMAIN-SUFFIX,bugsnag.com
 - DOMAIN-SUFFIX,crashlytics.com
