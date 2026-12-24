@@ -133,6 +133,15 @@ payload:
 - DOMAIN-SUFFIX,virtualearth.net
 - DOMAIN-SUFFIX,visualstudio.com
 - DOMAIN-SUFFIX,windows-ppe.net
+- DOMAIN-SUFFIX,cloud.microsoft
+- DOMAIN-SUFFIX,office.com
+- DOMAIN-SUFFIX,office.net
+- DOMAIN-SUFFIX,office365.com
+- DOMAIN-SUFFIX,officeppe.net
+- DOMAIN-SUFFIX,o365weve.com
+- DOMAIN-SUFFIX,oaspapps.com
+- DOMAIN-SUFFIX,msocdn.com
+- DOMAIN-SUFFIX,windows.net
 
 # Huawei
 - DOMAIN-SUFFIX,dbankcdn.com
