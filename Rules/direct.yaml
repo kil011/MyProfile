@@ -19,7 +19,6 @@ payload:
 - IP-CIDR,192.0.2.0/24,no-resolve
 - IP-CIDR,192.168.0.0/16,no-resolve
 - IP-CIDR,192.88.99.0/24,no-resolve
-- IP-CIDR,198.18.0.0/15,no-resolve
 - IP-CIDR,198.51.100.0/24,no-resolve
 - IP-CIDR,203.0.113.0/24,no-resolve
 - IP-CIDR,224.0.0.0/3,no-resolve
@@ -248,7 +247,6 @@ payload:
 # Tencent
 - DOMAIN-SUFFIX,foxmail.com
 - DOMAIN-SUFFIX,gtimg.com
-- DOMAIN-SUFFIX,y.gtimg.cn
 - DOMAIN-SUFFIX,idqqimg.com
 - DOMAIN-SUFFIX,igamecj.com
 - DOMAIN-SUFFIX,myapp.com
@@ -646,8 +644,6 @@ payload:
 - DOMAIN-SUFFIX,szbdyd.com
 - DOMAIN-SUFFIX,bsb.mugendaimewtype.com
 - DOMAIN-SUFFIX,bsb.prts.cc
-- DOMAIN-SUFFIX,edge.mountaintoys.cn
-- DOMAIN-SUFFIX,mcdn.nasvideo.cn
 - DOMAIN-SUFFIX,acg.tv
 - DOMAIN-SUFFIX,acgvideo.com
 - DOMAIN-SUFFIX,b23.tv
