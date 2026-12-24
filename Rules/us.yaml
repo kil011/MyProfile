@@ -76,7 +76,6 @@ payload:
 - DOMAIN,anthropic.com.cdn.cloudflare.net
 - DOMAIN,browser-intake-us5-datadoghq.com
 #- DOMAIN,challenges.cloudflare.com
-- DOMAIN,fcmtoken.googleapis.com
 - DOMAIN,r.stripe.com
 - DOMAIN,servd-anthropic-website.b-cdn.net
 - DOMAIN-SUFFIX,sentry.io
