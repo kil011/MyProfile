@@ -77,6 +77,13 @@ payload:
 - DOMAIN-SUFFIX,whatleaks.com
 - DOMAIN,checkip.amazonaws.com
 - DOMAIN,ip.skk.moe
+- DOMAIN,stun.miwifi.com
+- DOMAIN,stun.qq.com
+- DOMAIN,stun.chat.bilibili.com
+- DOMAIN,stun.douyucdn.cn
+- DOMAIN,stun1.douyucdn.cn
+- DOMAIN,stun.hitv.com
+- DOMAIN,stun.cdnbye.com
 
 # Speedtest
 - DOMAIN-SUFFIX,speedtest.net
