@@ -210,9 +210,15 @@ payload:
 - DOMAIN-SUFFIX,live.com
 - DOMAIN-SUFFIX,live.net
 - DOMAIN-SUFFIX,login.windows.net
+- DOMAIN,login.microsoft.com
+- DOMAIN-SUFFIX,auth.microsoft.com
+- DOMAIN,accounts.accesscontrol.windows.net
 
 # Microsoft - Outlook
 - DOMAIN-SUFFIX,outlook.com
+- DOMAIN,outlook.office.com
+- DOMAIN,outlook.office365.com
+- DOMAIN,outlook.cloud.microsoft
 - DOMAIN-SUFFIX,outlookmobile.com
 - DOMAIN-SUFFIX,hotmail.com
 - DOMAIN-SUFFIX,acompli.com
@@ -220,6 +226,7 @@ payload:
 
 # Microsoft - Teams
 - DOMAIN-SUFFIX,teams.microsoft.com
+- DOMAIN-SUFFIX,teams.cloud.microsoft
 - DOMAIN-SUFFIX,mstea.ms
 - DOMAIN-SUFFIX,lync.com
 - DOMAIN-SUFFIX,skype.com
@@ -231,6 +238,7 @@ payload:
 - DOMAIN-SUFFIX,bing.net
 - DOMAIN-SUFFIX,bingapis.com
 - DOMAIN-SUFFIX,copilot.microsoft.com
+- DOMAIN,copilot.cloud.microsoft
 - DOMAIN-SUFFIX,copilot.com
 
 # Microsoft - OneDrive & SharePoint & OneNote
