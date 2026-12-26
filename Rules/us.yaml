@@ -70,6 +70,7 @@ payload:
 - DOMAIN,anthropic.auth0.com
 - DOMAIN,anthropic.com.cdn.cloudflare.net
 - DOMAIN,browser-intake-us5-datadoghq.com
+- DOMAIN,http-intake.logs.us5.datadoghq.com
 - DOMAIN,o1158394.ingest.us.sentry.io
 - DOMAIN,r.stripe.com
 - DOMAIN,servd-anthropic-website.b-cdn.net
