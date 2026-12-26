@@ -87,7 +87,6 @@ payload:
 - DOMAIN-SUFFIX,xn--fiqs8s
 - DOMAIN-SUFFIX,xn--55qx5d
 - DOMAIN-SUFFIX,xn--io0a7i
-- GEOIP,cn
 
 # ===== Devices =====
 # Apple
@@ -785,3 +784,4 @@ payload:
 - DOMAIN,st.dl.pinyuncloud.com
 - DOMAIN,xz.pphimalayanrt.com
 - DOMAIN,steampipe.steamcontent.tnkjmec.com
+- GEOIP,cn
