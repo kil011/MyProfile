@@ -89,33 +89,6 @@ payload:
 - DOMAIN-SUFFIX,touhou.tel
 
 # ===== AI =====
-# AI General
-- DOMAIN-SUFFIX,static.cloudflareinsights.com
-- DOMAIN-SUFFIX,algolia.net
-- DOMAIN-SUFFIX,auth0.com
-- DOMAIN-SUFFIX,arkoselabs.com
-- DOMAIN-SUFFIX,featuregates.org
-- DOMAIN-SUFFIX,intercom.io
-- DOMAIN-SUFFIX,intercomcdn.com
-- DOMAIN-SUFFIX,launchdarkly.com
-- DOMAIN-SUFFIX,stripe.com
-- DOMAIN-SUFFIX,amplitude.com
-- DOMAIN-SUFFIX,datadoghq.com
-- DOMAIN-SUFFIX,mixpanel.com
-- DOMAIN-SUFFIX,posthog.com
-- DOMAIN-SUFFIX,segment.com
-- DOMAIN-SUFFIX,segment.io
-- DOMAIN-SUFFIX,sentry.io
-- DOMAIN-SUFFIX,hcaptcha.com
-- DOMAIN-SUFFIX,stripe.network
-- DOMAIN-SUFFIX,sift.com
-- DOMAIN-SUFFIX,siftscience.com
-- DOMAIN-SUFFIX,statsig.com
-- DOMAIN-SUFFIX,statsigapi.net
-- DOMAIN-SUFFIX,featureassets.org
-- DOMAIN-SUFFIX,prodregistryv2.org
-- DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
-
 # OpenAI
 - DOMAIN-SUFFIX,chat.com
 - DOMAIN-SUFFIX,chatgpt.com
