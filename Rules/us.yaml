@@ -3,10 +3,8 @@ payload:
 # Retail
 - DOMAIN-SUFFIX,homedepot.com
 - DOMAIN-SUFFIX,homedepot.ca
-#- DOMAIN-SUFFIX,thdstatic.com
 - DOMAIN-SUFFIX,lowes.com
 - DOMAIN-SUFFIX,lowes.ca
-#- DOMAIN-SUFFIX,lowescdn.com
 - DOMAIN-SUFFIX,loweslink.com
 - DOMAIN-SUFFIX,bjs.com
 - DOMAIN-SUFFIX,dollargeneral.com
