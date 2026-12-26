@@ -62,7 +62,6 @@ payload:
 - DOMAIN-SUFFIX,claudepages.dev
 - DOMAIN-SUFFIX,claudestudio.com
 - DOMAIN-SUFFIX,claudeusercontent.com
-#- DOMAIN-SUFFIX,hcaptcha.com
 - DOMAIN-SUFFIX,intercom-messenger.com
 - DOMAIN-SUFFIX,intercomassets.com
 - DOMAIN-SUFFIX,siftscience.com
@@ -73,7 +72,6 @@ payload:
 - DOMAIN,anthropic.auth0.com
 - DOMAIN,anthropic.com.cdn.cloudflare.net
 - DOMAIN,browser-intake-us5-datadoghq.com
-#- DOMAIN,challenges.cloudflare.com
 - DOMAIN,r.stripe.com
 - DOMAIN,servd-anthropic-website.b-cdn.net
 - IP-CIDR,160.79.104.0/21,no-resolve
